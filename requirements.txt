@@ -1,0 +1,6 @@
+numpy>=1.26,<3
+pandas>=2.1,<4
+Pillow>=10
+matplotlib>=3.8
+torch>=2.4,<3
+jupyterlab>=4,<5
