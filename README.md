@@ -5,7 +5,7 @@
 - **Ноутбук:** [HW34.ipynb](HW34.ipynb)
 - **Данные:** [data/](data/)
 - **Метрики и предсказания:** [results/](results/)
-- **Условие:** [HW34_Assignment.pdf](HW34_Assignment.pdf)
+- **Условие:** [HW34_Assignment.pdf](docs/HW34_Assignment.pdf)
 
 ## Запуск
 
